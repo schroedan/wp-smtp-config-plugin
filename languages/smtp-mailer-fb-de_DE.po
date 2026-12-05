@@ -1,0 +1,893 @@
+# German translation for SMTP Mailer with fallback.
+msgid ""
+msgstr ""
+"Project-Id-Version: SMTP Mailer with fallback 2.3.0\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: smtp-mailer-fb\n"
+
+#: includes/class-smtp-mailer-fb-mailer.php:55
+msgid "The stored SMTP password could not be decrypted (encryption key changed?). Please enter the password again."
+msgstr "Das gespeicherte SMTP-Passwort konnte nicht entschlüsselt werden (Schlüssel geändert?). Bitte das Passwort neu eingeben."
+
+#: includes/class-smtp-mailer-fb-mailer.php:241
+msgid "Hint:"
+msgstr "Hinweis:"
+
+#: includes/class-smtp-mailer-fb-mailer.php:126
+msgid "Unknown error."
+msgstr "Unbekannter Fehler."
+
+#: includes/class-smtp-mailer-fb-mailer.php:246
+msgid "Primary account failed, email sent via fallback account. Error: %s"
+msgstr "Hauptkonto fehlgeschlagen, E-Mail wurde über das Fallback-Konto versendet. Fehler: %s"
+
+#: includes/class-smtp-mailer-fb-notifier.php:31
+msgid "Notifications are disabled."
+msgstr "Benachrichtigungen sind deaktiviert."
+
+#: includes/class-smtp-mailer-fb-notifier.php:36
+msgid "The fallback account is not available."
+msgstr "Das Fallback-Konto ist nicht verfügbar."
+
+#: includes/class-smtp-mailer-fb-notifier.php:41
+msgid "No administrator with a valid email address found."
+msgstr "Kein Administrator mit gültiger E-Mail-Adresse gefunden."
+
+#: includes/class-smtp-mailer-fb-notifier.php:51
+msgid "Throttled: a notification was already sent recently."
+msgstr "Gedrosselt: Es wurde kürzlich bereits eine Benachrichtigung gesendet."
+
+#: includes/class-smtp-mailer-fb-notifier.php:59
+msgid "The admin notification about the fallback could not be sent: %s"
+msgstr "Die Admin-Benachrichtigung über den Fallback konnte nicht gesendet werden: %s"
+
+#: includes/class-smtp-mailer-fb-admin.php:306
+msgid "Admin notification about the fallback sent to %d recipient."
+msgid_plural "Admin notification about the fallback sent to %d recipients."
+msgstr[0] "Admin-Benachrichtigung über den Fallback an %d Empfänger gesendet."
+msgstr[1] "Admin-Benachrichtigung über den Fallback an %d Empfänger gesendet."
+
+#: includes/class-smtp-mailer-fb-notifier.php:178
+msgid "[%s] SMTP: the fallback account was used"
+msgstr "[%s] SMTP: Das Fallback-Konto wurde verwendet"
+
+#: includes/class-smtp-mailer-fb-notifier.php:190
+msgid "(none)"
+msgstr "(keine)"
+
+#: includes/class-smtp-mailer-fb-notifier.php:193
+msgid "The primary SMTP account could not send an email. The email was delivered through the fallback SMTP account instead."
+msgstr "Das Haupt-SMTP-Konto konnte eine E-Mail nicht versenden. Die E-Mail wurde stattdessen über das Fallback-SMTP-Konto zugestellt."
+
+#: includes/class-smtp-mailer-fb-notifier.php:196
+msgid "Website: %s"
+msgstr "Website: %s"
+
+#: includes/class-smtp-mailer-fb-notifier.php:198
+msgid "Time: %s"
+msgstr "Zeitpunkt: %s"
+
+#: includes/class-smtp-mailer-fb-notifier.php:201
+msgid "Primary account: %1$s:%2$d (encryption: %3$s)"
+msgstr "Hauptkonto: %1$s:%2$d (Verschlüsselung: %3$s)"
+
+#: includes/class-smtp-mailer-fb-notifier.php:204
+msgid "Error details of the primary account"
+msgstr "Fehlerdetails des Hauptkontos"
+
+#: includes/class-smtp-mailer-fb-notifier.php:207
+msgid "Cause: %s"
+msgstr "Ursache: %s"
+
+#: includes/class-smtp-mailer-fb-notifier.php:209
+msgid "Server response: %s"
+msgstr "Serverantwort: %s"
+
+#: includes/class-smtp-mailer-fb-notifier.php:211
+msgid "What to check: %s"
+msgstr "Was prüfen: %s"
+
+#: includes/class-smtp-mailer-fb-notifier.php:214
+msgid "Technical message: %s"
+msgstr "Technische Meldung: %s"
+
+#: includes/class-smtp-mailer-fb-notifier.php:219
+msgid "Since the last notification the fallback account was used %d more time."
+msgid_plural "Since the last notification the fallback account was used %d more times."
+msgstr[0] "Seit der letzten Benachrichtigung wurde das Fallback-Konto %d weiteres Mal verwendet."
+msgstr[1] "Seit der letzten Benachrichtigung wurde das Fallback-Konto %d weitere Male verwendet."
+
+#: includes/class-smtp-mailer-fb-notifier.php:223
+msgid "Until the problem is fixed, you will be notified at most once every %d minute."
+msgid_plural "Until the problem is fixed, you will be notified at most once every %d minutes."
+msgstr[0] "Bis das Problem behoben ist, wirst du höchstens einmal pro %d Minute benachrichtigt."
+msgstr[1] "Bis das Problem behoben ist, wirst du höchstens einmal alle %d Minuten benachrichtigt."
+
+#: includes/class-smtp-mailer-fb-notifier.php:226
+msgid "Settings, connection test and log: %s"
+msgstr "Einstellungen, Verbindungstest und Protokoll: %s"
+
+#: includes/class-smtp-mailer-fb-admin.php:504
+msgid "SMTP Settings"
+msgstr "SMTP-Einstellungen"
+
+#: includes/class-smtp-mailer-fb-admin.php:55
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/class-smtp-mailer-fb-admin.php:72
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/class-smtp-mailer-fb-admin.php:495
+msgid "Sorry, you are not allowed to manage these settings."
+msgstr "Du hast leider keine Berechtigung, diese Einstellungen zu verwalten."
+
+#: includes/class-smtp-mailer-fb-admin.php:154
+msgid "Log cleared by user \"%1$s\" (ID %2$d)."
+msgstr "Protokoll geleert von Benutzer „%1$s“ (ID %2$d)."
+
+#: includes/class-smtp-mailer-fb-admin.php:155
+msgid "The log has been cleared."
+msgstr "Das Protokoll wurde geleert."
+
+#: includes/class-smtp-mailer-fb-admin.php:175
+msgid "Notification: the interval must be between 0 and 1440 minutes."
+msgstr "Benachrichtigung: Das Intervall muss zwischen 0 und 1440 Minuten liegen."
+
+#: includes/class-smtp-mailer-fb-admin.php:179
+msgid "A fallback account requires a primary account."
+msgstr "Ein Fallback-Konto setzt ein Hauptkonto voraus."
+
+#: includes/class-smtp-mailer-fb-admin.php:186
+msgid "The settings have not been saved. Please correct the errors."
+msgstr "Die Einstellungen wurden nicht gespeichert. Bitte die Fehler korrigieren."
+
+#: includes/class-smtp-mailer-fb-admin.php:208
+msgid "SMTP settings changed by user \"%1$s\" (ID %2$d)."
+msgstr "SMTP-Einstellungen geändert von Benutzer „%1$s“ (ID %2$d)."
+
+#: includes/class-smtp-mailer-fb-admin.php:209
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+#: includes/class-smtp-mailer-fb-admin.php:212
+msgid "The primary account uses no forced encryption. Credentials may be transmitted in plain text if the server does not offer STARTTLS."
+msgstr "Das Hauptkonto nutzt keine erzwungene Verschlüsselung. Zugangsdaten werden womöglich im Klartext übertragen, falls der Server kein STARTTLS anbietet."
+
+#: includes/class-smtp-mailer-fb-admin.php:215
+msgid "The fallback account uses no forced encryption. Credentials may be transmitted in plain text if the server does not offer STARTTLS."
+msgstr "Das Fallback-Konto nutzt keine erzwungene Verschlüsselung. Zugangsdaten werden womöglich im Klartext übertragen, falls der Server kein STARTTLS anbietet."
+
+#: includes/class-smtp-mailer-fb-admin.php:225
+msgid "Too many test emails. Please wait a minute."
+msgstr "Zu viele Test-E-Mails. Bitte eine Minute warten."
+
+#: includes/class-smtp-mailer-fb-admin.php:234
+msgid "Please enter a valid recipient email address."
+msgstr "Bitte eine gültige Empfänger-E-Mail-Adresse eingeben."
+
+#: includes/class-smtp-mailer-fb-admin.php:342
+msgid "%s is not configured or not enabled."
+msgstr "%s ist nicht konfiguriert oder nicht aktiviert."
+
+#: includes/class-smtp-mailer-fb-admin.php:251
+msgid "No SMTP account is configured. WordPress would use the PHP mail() function."
+msgstr "Es ist kein SMTP-Konto konfiguriert. WordPress würde die PHP-Funktion mail() verwenden."
+
+#: includes/class-smtp-mailer-fb-admin.php:543
+msgid "Automatic (primary, fallback on error)"
+msgstr "Automatisch (Hauptkonto, bei Fehler Fallback)"
+
+#: includes/class-smtp-mailer-fb-admin.php:544
+msgid "Primary SMTP account only"
+msgstr "Nur Haupt-SMTP-Konto"
+
+#: includes/class-smtp-mailer-fb-admin.php:545
+msgid "Fallback SMTP account only"
+msgstr "Nur Fallback-SMTP-Konto"
+
+#: includes/class-smtp-mailer-fb-admin.php:275
+msgid "[%s] SMTP test email"
+msgstr "[%s] SMTP-Test-E-Mail"
+
+#: includes/class-smtp-mailer-fb-admin.php:277
+msgid "If you received this email, SMTP is configured correctly on your WordPress website.\n\nTest mode: %s"
+msgstr "Wenn du diese E-Mail erhalten hast, ist SMTP auf deiner WordPress-Website korrekt eingerichtet.\n\nTestmodus: %s"
+
+#: includes/class-smtp-mailer-fb-admin.php:291
+msgid "sent successfully"
+msgstr "erfolgreich versendet"
+
+#: includes/class-smtp-mailer-fb-admin.php:308
+msgid "Admin notification not sent: %s"
+msgstr "Admin-Benachrichtigung nicht gesendet: %s"
+
+#: includes/class-smtp-mailer-fb-admin.php:313
+msgid "The test email was sent to %s."
+msgstr "Die Test-E-Mail wurde an %s gesendet."
+
+#: includes/class-smtp-mailer-fb-admin.php:320
+msgid "The test email could not be sent."
+msgstr "Die Test-E-Mail konnte nicht gesendet werden."
+
+#: includes/class-smtp-mailer-fb-admin.php:329
+msgid "Too many tests. Please wait a minute."
+msgstr "Zu viele Tests. Bitte eine Minute warten."
+
+#: includes/class-smtp-mailer-fb-admin.php:355
+msgid "All checks passed. The account is ready to send."
+msgstr "Alle Prüfungen bestanden. Das Konto ist bereit zum Versand."
+
+#: includes/class-smtp-mailer-fb-admin.php:355
+msgid "The connection test failed."
+msgstr "Der Verbindungstest ist fehlgeschlagen."
+
+#: includes/class-smtp-mailer-fb-admin.php:364
+msgid "Connection test successful."
+msgstr "Verbindungstest erfolgreich."
+
+#: includes/class-smtp-mailer-fb-admin.php:364
+msgid "Connection test failed."
+msgstr "Verbindungstest fehlgeschlagen."
+
+#: includes/class-smtp-mailer-fb-admin.php:375
+msgid "No valid WP_SMTP_* constants found in wp-config.php."
+msgstr "Keine gültigen WP_SMTP_*-Konstanten in der wp-config.php gefunden."
+
+#: includes/class-smtp-mailer-fb-admin.php:383
+msgid "The password could not be encrypted because no secure encryption key is available. Define SMTP_MAILER_FB_KEY in wp-config.php."
+msgstr "Das Passwort konnte nicht verschlüsselt werden, weil kein sicherer Schlüssel verfügbar ist. Bitte SMTP_MAILER_FB_KEY in der wp-config.php definieren."
+
+#: includes/class-smtp-mailer-fb-admin.php:391
+msgid "SMTP settings imported from wp-config.php by user \"%1$s\" (ID %2$d)."
+msgstr "SMTP-Einstellungen aus der wp-config.php importiert von Benutzer „%1$s“ (ID %2$d)."
+
+#: includes/class-smtp-mailer-fb-admin.php:392
+msgid "The settings from wp-config.php have been imported. Please remove the WP_SMTP_* constants (especially WP_SMTP_PASSWORD) from wp-config.php now."
+msgstr "Die Einstellungen aus der wp-config.php wurden importiert. Bitte jetzt die WP_SMTP_*-Konstanten (vor allem WP_SMTP_PASSWORD) aus der wp-config.php entfernen."
+
+#: includes/class-smtp-mailer-fb-admin.php:525
+msgid "Save Settings"
+msgstr "Einstellungen speichern"
+
+#: includes/class-smtp-mailer-fb-admin.php:531
+msgid "Send a Test Email"
+msgstr "Test-E-Mail senden"
+
+#: includes/class-smtp-mailer-fb-admin.php:536
+msgid "Recipient"
+msgstr "Empfänger"
+
+#: includes/class-smtp-mailer-fb-admin.php:560
+msgid "Account"
+msgstr "Konto"
+
+#: includes/class-smtp-mailer-fb-admin.php:547
+msgid "Test both accounts separately to make sure the fallback really works when it is needed."
+msgstr "Teste beide Konten einzeln, damit der Fallback im Ernstfall wirklich funktioniert."
+
+#: includes/class-smtp-mailer-fb-admin.php:551
+msgid "Send Test Email"
+msgstr "Test-E-Mail senden"
+
+#: includes/class-smtp-mailer-fb-admin.php:569
+msgid "Check Connection"
+msgstr "Verbindung prüfen"
+
+#: includes/class-smtp-mailer-fb-admin.php:555
+msgid "Checks DNS, connection, encryption, certificate, login and sender address step by step. No email is sent."
+msgstr "Prüft Schritt für Schritt DNS, Verbindung, Verschlüsselung, Zertifikat, Anmeldung und Absenderadresse. Es wird keine E-Mail gesendet."
+
+#: includes/class-smtp-mailer-fb-admin.php:588
+msgid "Notification on Fallback"
+msgstr "Benachrichtigung bei Fallback"
+
+#: includes/class-smtp-mailer-fb-admin.php:589
+msgid "When the fallback account has to be used, an email with the error details of the primary account is sent to all administrators through the fallback account. The connection test never sends this notification."
+msgstr "Muss das Fallback-Konto verwendet werden, erhalten alle Administratoren über das Fallback-Konto eine E-Mail mit den Fehlerdetails des Hauptkontos. Der Verbindungstest sendet diese Benachrichtigung nie."
+
+#: includes/class-smtp-mailer-fb-admin.php:592
+msgid "Notify administrators"
+msgstr "Administratoren benachrichtigen"
+
+#: includes/class-smtp-mailer-fb-admin.php:596
+msgid "Send a notification when the fallback account is used"
+msgstr "Benachrichtigung senden, wenn das Fallback-Konto verwendet wird"
+
+#: includes/class-smtp-mailer-fb-admin.php:601
+msgid "Recipients: no administrator with a valid email address found."
+msgstr "Empfänger: kein Administrator mit gültiger E-Mail-Adresse gefunden."
+
+#: includes/class-smtp-mailer-fb-admin.php:604
+msgid "Recipients: %s"
+msgstr "Empfänger: %s"
+
+#: includes/class-smtp-mailer-fb-admin.php:611
+msgid "Maximum frequency"
+msgstr "Maximale Häufigkeit"
+
+#: includes/class-smtp-mailer-fb-admin.php:616
+msgid "At most once every %s minutes"
+msgstr "Höchstens einmal alle %s Minuten"
+
+#: includes/class-smtp-mailer-fb-admin.php:620
+msgid "0 = notify on every use of the fallback. Further uses within the interval are counted and reported in the next notification."
+msgstr "0 = bei jeder Verwendung des Fallbacks benachrichtigen. Weitere Verwendungen innerhalb des Intervalls werden gezählt und in der nächsten Benachrichtigung genannt."
+
+#: includes/class-smtp-mailer-fb-admin.php:645
+msgid "Used automatically only if sending via the primary account fails (e.g. server unreachable, authentication failed)."
+msgstr "Wird nur automatisch verwendet, wenn der Versand über das Hauptkonto fehlschlägt (z. B. Server nicht erreichbar, Anmeldung fehlgeschlagen)."
+
+#: includes/class-smtp-mailer-fb-admin.php:647
+msgid "All emails are sent via this account."
+msgstr "Alle E-Mails werden über dieses Konto versendet."
+
+#: includes/class-smtp-mailer-fb-admin.php:654
+msgid "Enable"
+msgstr "Aktivieren"
+
+#: includes/class-smtp-mailer-fb-admin.php:658
+msgid "Use this account as fallback"
+msgstr "Dieses Konto als Fallback verwenden"
+
+#: includes/class-smtp-mailer-fb-admin.php:664
+msgid "SMTP host"
+msgstr "SMTP-Host"
+
+#: includes/class-smtp-mailer-fb-admin.php:668
+msgid "Leave empty to disable SMTP (WordPress then uses PHP mail())."
+msgstr "Leer lassen, um SMTP zu deaktivieren (WordPress nutzt dann PHP mail())."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:555
+msgid "Encryption"
+msgstr "Verschlüsselung"
+
+#: includes/class-smtp-mailer-fb-admin.php:676
+msgid "SSL/TLS (implicit, usually port 465)"
+msgstr "SSL/TLS (implizit, meist Port 465)"
+
+#: includes/class-smtp-mailer-fb-admin.php:677
+msgid "STARTTLS (usually port 587)"
+msgstr "STARTTLS (meist Port 587)"
+
+#: includes/class-smtp-mailer-fb-admin.php:678
+msgid "None (not recommended)"
+msgstr "Keine (nicht empfohlen)"
+
+#: includes/class-smtp-mailer-fb-admin.php:683
+msgid "Port"
+msgstr "Port"
+
+#: includes/class-smtp-mailer-fb-admin.php:686
+msgid "Leave empty for the default port of the selected encryption."
+msgstr "Leer lassen für den Standard-Port der gewählten Verschlüsselung."
+
+#: includes/class-smtp-mailer-fb-admin.php:690
+msgid "Username"
+msgstr "Benutzername"
+
+#: includes/class-smtp-mailer-fb-admin.php:693
+msgid "Leave empty if the server does not require authentication."
+msgstr "Leer lassen, wenn der Server keine Anmeldung verlangt."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:468
+msgid "Password"
+msgstr "Passwort"
+
+#: includes/class-smtp-mailer-fb-admin.php:700
+msgid "(unchanged)"
+msgstr "(unverändert)"
+
+#: includes/class-smtp-mailer-fb-admin.php:705
+msgid "From"
+msgstr "Absender"
+
+#: includes/class-smtp-mailer-fb-admin.php:715
+msgid "Name (optional)"
+msgstr "Name (optional)"
+
+#: includes/class-smtp-mailer-fb-admin.php:707
+msgid "From name"
+msgstr "Absendername"
+
+#: includes/class-smtp-mailer-fb-admin.php:709
+msgid "Sender address for all emails sent via this account. Most SMTP servers only accept addresses belonging to the account."
+msgstr "Absenderadresse für alle E-Mails über dieses Konto. Die meisten SMTP-Server akzeptieren nur Adressen, die zum Konto gehören."
+
+#: includes/class-smtp-mailer-fb-admin.php:713
+msgid "Reply-To"
+msgstr "Antwort an"
+
+#: includes/class-smtp-mailer-fb-admin.php:715
+msgid "Reply-To name"
+msgstr "Antwort-an-Name"
+
+#: includes/class-smtp-mailer-fb-admin.php:717
+msgid "Optional. Only used if the email does not already define a Reply-To address."
+msgstr "Optional. Wird nur verwendet, wenn die E-Mail nicht schon eine Antwort-an-Adresse enthält."
+
+#: includes/class-smtp-mailer-fb-admin.php:721
+msgid "Timeout"
+msgstr "Timeout"
+
+#: includes/class-smtp-mailer-fb-admin.php:724
+msgid "seconds"
+msgstr "Sekunden"
+
+#: includes/class-smtp-mailer-fb-admin.php:725
+msgid "How long to wait for the server. A short timeout makes the switch to the fallback account faster."
+msgstr "Wie lange auf den Server gewartet wird. Ein kurzes Timeout beschleunigt den Wechsel zum Fallback-Konto."
+
+#: includes/class-smtp-mailer-fb-admin.php:739
+msgid "No password stored. The password is stored encrypted and is never displayed again."
+msgstr "Kein Passwort gespeichert. Das Passwort wird verschlüsselt gespeichert und nie wieder angezeigt."
+
+#: includes/class-smtp-mailer-fb-admin.php:745
+msgid "A password is stored (encrypted). Leave the field empty to keep it."
+msgstr "Ein Passwort ist gespeichert (verschlüsselt). Feld leer lassen, um es zu behalten."
+
+#: includes/class-smtp-mailer-fb-admin.php:747
+msgid "The stored password cannot be decrypted (the encryption key has changed). Please enter the password again."
+msgstr "Das gespeicherte Passwort kann nicht entschlüsselt werden (der Schlüssel hat sich geändert). Bitte das Passwort neu eingeben."
+
+#: includes/class-smtp-mailer-fb-admin.php:752
+msgid "Delete stored password"
+msgstr "Gespeichertes Passwort löschen"
+
+#: includes/class-smtp-mailer-fb-admin.php:762
+msgid "The PHP sodium extension is not available. Passwords cannot be stored."
+msgstr "Die PHP-Erweiterung sodium ist nicht verfügbar. Passwörter können nicht gespeichert werden."
+
+#: includes/class-smtp-mailer-fb-admin.php:771
+msgid "SMTP_MAILER_FB_KEY is too short and is ignored. It must be at least %d characters long."
+msgstr "SMTP_MAILER_FB_KEY ist zu kurz und wird ignoriert. Er muss mindestens %d Zeichen lang sein."
+
+#: includes/class-smtp-mailer-fb-admin.php:779
+msgid "Passwords are encrypted with the key WP_SMTP_CONFIG_KEY from wp-config.php. This old name keeps working; you can rename it to SMTP_MAILER_FB_KEY (same value)."
+msgstr "Passwörter werden mit dem Schlüssel WP_SMTP_CONFIG_KEY aus der wp-config.php verschlüsselt. Dieser alte Name funktioniert weiter; du kannst ihn in SMTP_MAILER_FB_KEY umbenennen (gleicher Wert)."
+
+#: includes/class-smtp-mailer-fb-admin.php:780
+msgid "Passwords are encrypted with the key SMTP_MAILER_FB_KEY from wp-config.php."
+msgstr "Passwörter werden mit dem Schlüssel SMTP_MAILER_FB_KEY aus der wp-config.php verschlüsselt."
+
+#: includes/class-smtp-mailer-fb-admin.php:787
+msgid "Passwords are currently encrypted with a key derived from the security salts in wp-config.php. If the salts are changed, the passwords must be entered again."
+msgstr "Passwörter werden derzeit mit einem Schlüssel verschlüsselt, der aus den Sicherheits-Salts der wp-config.php abgeleitet ist. Werden die Salts geändert, müssen die Passwörter neu eingegeben werden."
+
+#: includes/class-smtp-mailer-fb-admin.php:789
+msgid "No secure encryption key is available (the salts in wp-config.php are missing or still the defaults). Passwords cannot be stored."
+msgstr "Es ist kein sicherer Schlüssel verfügbar (die Salts in der wp-config.php fehlen oder sind noch die Standardwerte). Passwörter können nicht gespeichert werden."
+
+#: includes/class-smtp-mailer-fb-admin.php:792
+msgid "Recommended: add a dedicated key to wp-config.php (a new random key is generated on every page load). Existing passwords are migrated automatically."
+msgstr "Empfohlen: einen eigenen Schlüssel in die wp-config.php eintragen (bei jedem Seitenaufruf wird ein neuer Zufallsschlüssel erzeugt). Vorhandene Passwörter werden automatisch umgestellt."
+
+#: includes/class-smtp-mailer-fb-admin.php:800
+msgid "The primary account is currently read from the WP_SMTP_* constants in wp-config.php. Import these settings to manage them here; the password will be stored encrypted."
+msgstr "Das Hauptkonto wird derzeit aus den WP_SMTP_*-Konstanten der wp-config.php gelesen. Importiere diese Einstellungen, um sie hier zu verwalten; das Passwort wird dabei verschlüsselt gespeichert."
+
+#: includes/class-smtp-mailer-fb-admin.php:803
+msgid "Import settings from wp-config.php"
+msgstr "Einstellungen aus der wp-config.php importieren"
+
+#: includes/class-smtp-mailer-fb-admin.php:810
+msgid "WP_SMTP_* constants are still defined in wp-config.php but are ignored because settings are saved here. Please remove them, especially WP_SMTP_PASSWORD, which is stored in plain text."
+msgstr "In der wp-config.php sind noch WP_SMTP_*-Konstanten definiert. Sie werden ignoriert, weil hier Einstellungen gespeichert sind. Bitte entfernen, vor allem WP_SMTP_PASSWORD, das dort im Klartext steht."
+
+#: includes/class-smtp-mailer-fb-admin.php:820
+msgid "Log"
+msgstr "Protokoll"
+
+#: includes/class-smtp-mailer-fb-admin.php:821
+msgid "Switches to the fallback account, admin notifications, failed deliveries and configuration changes (most recent first). Passwords are never logged."
+msgstr "Wechsel zum Fallback-Konto, Admin-Benachrichtigungen, fehlgeschlagene Zustellungen und Konfigurationsänderungen (neueste zuerst). Passwörter werden nie protokolliert."
+
+#: includes/class-smtp-mailer-fb-admin.php:823
+msgid "No entries."
+msgstr "Keine Einträge."
+
+#: includes/class-smtp-mailer-fb-admin.php:828
+msgid "Time"
+msgstr "Zeit"
+
+#: includes/class-smtp-mailer-fb-admin.php:829
+msgid "Event"
+msgstr "Ereignis"
+
+#: includes/class-smtp-mailer-fb-admin.php:830
+msgid "Details"
+msgstr "Details"
+
+#: includes/class-smtp-mailer-fb-admin.php:841
+msgid "Fallback used"
+msgstr "Fallback verwendet"
+
+#: includes/class-smtp-mailer-fb-admin.php:843
+msgid "Notification"
+msgstr "Benachrichtigung"
+
+#: includes/class-smtp-mailer-fb-admin.php:845
+msgid "Configuration"
+msgstr "Konfiguration"
+
+#: includes/class-smtp-mailer-fb-admin.php:847
+msgid "Delivery failed"
+msgstr "Zustellung fehlgeschlagen"
+
+#: includes/class-smtp-mailer-fb-admin.php:858
+msgid "Clear Log"
+msgstr "Protokoll leeren"
+
+#: includes/class-smtp-mailer-fb-admin.php:915
+msgid "Server response:"
+msgstr "Serverantwort:"
+
+#: includes/class-smtp-mailer-fb-admin.php:917
+msgid "Error message:"
+msgstr "Fehlermeldung:"
+
+#: includes/class-smtp-mailer-fb-admin.php:920
+msgid "What to check:"
+msgstr "Was prüfen:"
+
+#: includes/class-smtp-mailer-fb-admin.php:923
+msgid "Technical details (SMTP log, passwords and message content removed)"
+msgstr "Technische Details (SMTP-Protokoll, ohne Passwörter und Nachrichteninhalt)"
+
+#: includes/class-smtp-mailer-fb-settings.php:367
+msgid "%s: The SMTP host is not a valid host name or IP address."
+msgstr "%s: Der SMTP-Host ist kein gültiger Hostname und keine gültige IP-Adresse."
+
+#: includes/class-smtp-mailer-fb-settings.php:371
+msgid "%s: Please enter an SMTP host or disable the fallback account."
+msgstr "%s: Bitte einen SMTP-Host eintragen oder das Fallback-Konto deaktivieren."
+
+#: includes/class-smtp-mailer-fb-settings.php:387
+msgid "%s: The port must be a number between 1 and 65535."
+msgstr "%s: Der Port muss eine Zahl zwischen 1 und 65535 sein."
+
+#: includes/class-smtp-mailer-fb-settings.php:398
+msgid "%s: The timeout must be between 1 and 120 seconds."
+msgstr "%s: Das Timeout muss zwischen 1 und 120 Sekunden liegen."
+
+#: includes/class-smtp-mailer-fb-settings.php:411
+msgid "%1$s: \"%2$s\" is not a valid email address."
+msgstr "%1$s: „%2$s“ ist keine gültige E-Mail-Adresse."
+
+#: includes/class-smtp-mailer-fb-settings.php:413
+msgid "From email"
+msgstr "Absender-E-Mail"
+
+#: includes/class-smtp-mailer-fb-settings.php:413
+msgid "Reply-To email"
+msgstr "Antwort-an-E-Mail"
+
+#: includes/class-smtp-mailer-fb-settings.php:428
+msgid "%s: The password contains invalid characters or is too long."
+msgstr "%s: Das Passwort enthält ungültige Zeichen oder ist zu lang."
+
+#: includes/class-smtp-mailer-fb-settings.php:433
+msgid "%s: The password could not be stored because no secure encryption key is available. Define SMTP_MAILER_FB_KEY in wp-config.php."
+msgstr "%s: Das Passwort konnte nicht gespeichert werden, weil kein sicherer Schlüssel verfügbar ist. Bitte SMTP_MAILER_FB_KEY in der wp-config.php definieren."
+
+#: includes/class-smtp-mailer-fb-settings.php:530
+msgid "Fallback SMTP account"
+msgstr "Fallback-SMTP-Konto"
+
+#: includes/class-smtp-mailer-fb-settings.php:530
+msgid "Primary SMTP account"
+msgstr "Haupt-SMTP-Konto"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:310
+msgid "The host name %s could not be resolved (DNS)."
+msgstr "Der Hostname %s konnte nicht aufgelöst werden (DNS)."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:311
+msgid "Check the spelling of the SMTP host. If it is correct, the DNS resolver of the web server may be failing."
+msgstr "Prüfe die Schreibweise des SMTP-Hosts. Ist sie korrekt, funktioniert eventuell die DNS-Auflösung des Webservers nicht."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:316
+msgid "The host %s is not reachable (network unreachable / no route to host)."
+msgstr "Der Host %s ist nicht erreichbar (Netzwerk nicht erreichbar / keine Route zum Host)."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:317
+msgid "Network or IPv6 problem on the web server. Try the IPv4 address of the server or ask your hosting provider."
+msgstr "Netzwerk- oder IPv6-Problem auf dem Webserver. Versuche die IPv4-Adresse des Servers oder frage deinen Hoster."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:322
+msgid "The connection to %1$s on port %2$d was refused."
+msgstr "Die Verbindung zu %1$s auf Port %2$d wurde abgelehnt."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:323
+msgid "Nothing is listening on this port or a firewall actively rejects the connection. Check the port: usually 465 for SSL/TLS, 587 for STARTTLS."
+msgstr "Auf diesem Port lauscht kein Dienst, oder eine Firewall lehnt die Verbindung aktiv ab. Prüfe den Port: meist 465 für SSL/TLS, 587 für STARTTLS."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:328
+msgid "No connection to %1$s on port %2$d within the timeout."
+msgstr "Keine Verbindung zu %1$s auf Port %2$d innerhalb des Timeouts."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:329
+msgid "A firewall is probably blocking the connection. Many hosting providers block outgoing connections on ports 25, 465 or 587; ask your hosting provider. Also check host and port."
+msgstr "Vermutlich blockiert eine Firewall die Verbindung. Viele Hoster sperren ausgehende Verbindungen auf den Ports 25, 465 oder 587 – frage bei deinem Hoster nach. Prüfe außerdem Host und Port."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:338
+msgid "The connection was established, but the server did not send an SMTP greeting."
+msgstr "Die Verbindung wurde aufgebaut, aber der Server hat keine SMTP-Begrüßung gesendet."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:334
+msgid "This usually happens when STARTTLS or no encryption is selected for a port that expects implicit SSL/TLS (typically 465). Select \"SSL/TLS\" or use port 587."
+msgstr "Das passiert meist, wenn STARTTLS oder keine Verschlüsselung für einen Port gewählt ist, der implizites SSL/TLS erwartet (typisch 465). Wähle „SSL/TLS“ oder nutze Port 587."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:339
+msgid "The service on this port may not be an SMTP server, or it is overloaded. Check host and port."
+msgstr "Der Dienst auf diesem Port ist eventuell kein SMTP-Server oder überlastet. Prüfe Host und Port."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:343
+msgid "The server stopped responding during the SMTP dialogue."
+msgstr "Der Server hat während des SMTP-Dialogs nicht mehr geantwortet."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:344
+msgid "The server is overloaded or a firewall interrupts the connection. Try a longer timeout or try again later."
+msgstr "Der Server ist überlastet oder eine Firewall unterbricht die Verbindung. Versuche ein längeres Timeout oder probiere es später erneut."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:348
+msgid "The TLS handshake failed because the server does not speak TLS directly on this port."
+msgstr "Der TLS-Handshake ist fehlgeschlagen, weil der Server auf diesem Port nicht direkt TLS spricht."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:349
+msgid "\"SSL/TLS\" (implicit) is probably selected for a port that expects STARTTLS or no encryption (typically 587 or 25). Select \"STARTTLS\" or use port 465."
+msgstr "Vermutlich ist „SSL/TLS“ (implizit) für einen Port gewählt, der STARTTLS oder keine Verschlüsselung erwartet (typisch 587 oder 25). Wähle „STARTTLS“ oder nutze Port 465."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:353
+msgid "The TLS certificate of the server has expired."
+msgstr "Das TLS-Zertifikat des Servers ist abgelaufen."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:354
+msgid "The operator of the mail server must renew the certificate. Until then, use another host name of the provider if available."
+msgstr "Der Betreiber des Mailservers muss das Zertifikat erneuern. Nutze bis dahin, falls vorhanden, einen anderen Hostnamen des Anbieters."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:359
+msgid "The TLS certificate of the server is not valid for the host name %s."
+msgstr "Das TLS-Zertifikat des Servers ist nicht für den Hostnamen %s ausgestellt."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:360
+msgid "Use the host name the certificate was issued for (the connection test shows it), usually the official mail server name of your provider instead of your own domain or an IP address."
+msgstr "Nutze den Hostnamen, für den das Zertifikat ausgestellt ist (der Verbindungstest zeigt ihn an) – meist den offiziellen Mailserver-Namen des Anbieters statt der eigenen Domain oder einer IP-Adresse."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:364
+msgid "The TLS certificate of the server is self-signed or issued by an unknown certificate authority."
+msgstr "Das TLS-Zertifikat des Servers ist selbstsigniert oder von einer unbekannten Zertifizierungsstelle ausgestellt."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:365
+msgid "Use the host name documented by your provider, which normally has a valid certificate. Disabling certificate verification is deliberately not supported because it would expose the password."
+msgstr "Nutze den vom Anbieter dokumentierten Hostnamen, der normalerweise ein gültiges Zertifikat hat. Das Abschalten der Zertifikatsprüfung wird bewusst nicht unterstützt, weil es das Passwort gefährden würde."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:369
+msgid "The TLS certificate of the server could not be verified."
+msgstr "Das TLS-Zertifikat des Servers konnte nicht überprüft werden."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:370
+msgid "Check the host name and whether the CA certificates of the web server are up to date. The connection test shows details about the certificate."
+msgstr "Prüfe den Hostnamen und ob die CA-Zertifikate des Webservers aktuell sind. Der Verbindungstest zeigt Details zum Zertifikat."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:374
+msgid "The server does not support STARTTLS on this port."
+msgstr "Der Server unterstützt auf diesem Port kein STARTTLS."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:375
+msgid "Select \"SSL/TLS\" with port 465 or ask your provider for the correct settings."
+msgstr "Wähle „SSL/TLS“ mit Port 465 oder frage deinen Anbieter nach den richtigen Einstellungen."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:379
+msgid "The encrypted connection (TLS) could not be established."
+msgstr "Die verschlüsselte Verbindung (TLS) konnte nicht aufgebaut werden."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:380
+msgid "Check encryption and port. The technical details contain the OpenSSL error message."
+msgstr "Prüfe Verschlüsselung und Port. Die technischen Details enthalten die OpenSSL-Fehlermeldung."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:384
+msgid "The server requires an app-specific password."
+msgstr "Der Server verlangt ein App-spezifisches Passwort."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:385
+msgid "Create an app password in your mail account (needed with two-factor authentication) and enter it here."
+msgstr "Erstelle in deinem Mailkonto ein App-Passwort (nötig bei Zwei-Faktor-Anmeldung) und trage es hier ein."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:389
+msgid "The server only allows login over an encrypted connection."
+msgstr "Der Server erlaubt die Anmeldung nur über eine verschlüsselte Verbindung."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:390
+msgid "Select \"STARTTLS\" (port 587) or \"SSL/TLS\" (port 465)."
+msgstr "Wähle „STARTTLS“ (Port 587) oder „SSL/TLS“ (Port 465)."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:394
+msgid "The server offers no supported login method."
+msgstr "Der Server bietet kein unterstütztes Anmeldeverfahren an."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:395
+msgid "Many servers only offer login after encryption has been established. Select \"STARTTLS\" or \"SSL/TLS\"."
+msgstr "Viele Server bieten die Anmeldung erst nach aufgebauter Verschlüsselung an. Wähle „STARTTLS“ oder „SSL/TLS“."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:399
+msgid "Login failed: the server rejected the username or password."
+msgstr "Anmeldung fehlgeschlagen: Der Server hat Benutzername oder Passwort abgelehnt."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:400
+msgid "Check the username (often the full email address) and the password. With two-factor authentication (e.g. Google, Microsoft 365) an app password is usually required; with Microsoft 365, SMTP AUTH must also be enabled for the mailbox."
+msgstr "Prüfe den Benutzernamen (oft die vollständige E-Mail-Adresse) und das Passwort. Bei Zwei-Faktor-Anmeldung (z. B. Google, Microsoft 365) ist meist ein App-Passwort nötig; bei Microsoft 365 muss außerdem SMTP AUTH für das Postfach aktiviert sein."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:404
+msgid "The server refuses to accept the email (relaying denied or login required)."
+msgstr "Der Server nimmt die E-Mail nicht an (Relaying verweigert oder Anmeldung erforderlich)."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:405
+msgid "Enter username and password for this account, or check that the account is allowed to send emails."
+msgstr "Trage Benutzername und Passwort für dieses Konto ein oder prüfe, ob das Konto E-Mails versenden darf."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:409
+msgid "The server temporarily refuses emails (sending limit or temporary error)."
+msgstr "Der Server lehnt E-Mails vorübergehend ab (Versandlimit oder temporärer Fehler)."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:410
+msgid "A sending limit may have been reached or the server has a temporary problem. Try again later or check the limits of your mail plan."
+msgstr "Eventuell ist ein Versandlimit erreicht oder der Server hat ein vorübergehendes Problem. Versuche es später erneut oder prüfe die Limits deines Mail-Tarifs."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:414
+msgid "The server rejected the sender address."
+msgstr "Der Server hat die Absenderadresse abgelehnt."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:415
+msgid "Most SMTP servers only accept the address of the account (or its aliases) as sender. Adjust the From address of this account."
+msgstr "Die meisten SMTP-Server akzeptieren nur die Adresse des Kontos (oder deren Aliase) als Absender. Passe die Absenderadresse dieses Kontos an."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:419
+msgid "The server rejected the recipient address."
+msgstr "Der Server hat die Empfängeradresse abgelehnt."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:420
+msgid "Check the recipient address. Some servers only deliver to their own mailboxes without login."
+msgstr "Prüfe die Empfängeradresse. Manche Server stellen ohne Anmeldung nur an eigene Postfächer zu."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:424
+msgid "The server rejected the message."
+msgstr "Der Server hat die Nachricht abgelehnt."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:425
+msgid "Possible causes: spam filter, message too large or sending limit exceeded. See the server response."
+msgstr "Mögliche Ursachen: Spamfilter, Nachricht zu groß oder Versandlimit überschritten. Siehe Serverantwort."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:430
+msgid "Could not connect to %1$s on port %2$d."
+msgstr "Keine Verbindung zu %1$s auf Port %2$d möglich."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:431
+msgid "Check host, port and encryption. Run the connection test for a step-by-step analysis."
+msgstr "Prüfe Host, Port und Verschlüsselung. Der Verbindungstest analysiert das Problem Schritt für Schritt."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:435
+msgid "Sending failed."
+msgstr "Versand fehlgeschlagen."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:436
+msgid "See the server response and the technical details. The connection test can help to narrow down the problem."
+msgstr "Siehe Serverantwort und technische Details. Der Verbindungstest hilft, das Problem einzugrenzen."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:468
+msgid "The stored password could not be decrypted. Please enter it again."
+msgstr "Das gespeicherte Passwort konnte nicht entschlüsselt werden. Bitte neu eingeben."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:496
+msgid "DNS"
+msgstr "DNS"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:475
+msgid "IP address, no DNS lookup needed."
+msgstr "IP-Adresse, keine DNS-Abfrage nötig."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:491
+msgid "%s could not be resolved."
+msgstr "%s konnte nicht aufgelöst werden."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:496
+msgid "%1$s resolves to %2$s (%3$d ms)."
+msgstr "%1$s wird aufgelöst zu %2$s (%3$d ms)."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:524
+msgid "Connection and TLS handshake"
+msgstr "Verbindung und TLS-Handshake"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:524
+msgid "Connection"
+msgstr "Verbindung"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:525
+msgid "Connected to %1$s:%2$d (%3$d ms)."
+msgstr "Verbunden mit %1$s:%2$d (%3$d ms)."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:528
+msgid "Server greeting"
+msgstr "Server-Begrüßung"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:542
+msgid "The server does not offer STARTTLS."
+msgstr "Der Server bietet kein STARTTLS an."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:553
+msgid "Encryption established."
+msgstr "Verschlüsselung aufgebaut."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:556
+msgid "No encryption selected, but the server offers STARTTLS. Select \"STARTTLS\" so the password is not transmitted in plain text."
+msgstr "Keine Verschlüsselung gewählt, aber der Server bietet STARTTLS an. Wähle „STARTTLS“, damit das Passwort nicht im Klartext übertragen wird."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:557
+msgid "The connection is not encrypted."
+msgstr "Die Verbindung ist nicht verschlüsselt."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:565
+msgid "Certificate"
+msgstr "Zertifikat"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:577
+msgid "Login"
+msgstr "Anmeldung"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:575
+msgid "Logged in as %s."
+msgstr "Angemeldet als %s."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:577
+msgid "No username configured, login skipped."
+msgstr "Kein Benutzername eingetragen, Anmeldung übersprungen."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:588
+msgid "Sender address"
+msgstr "Absenderadresse"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:588
+msgid "The server accepts %s as sender (no email was sent)."
+msgstr "Der Server akzeptiert %s als Absender (es wurde keine E-Mail gesendet)."
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:628
+msgid "Certificate (not trusted)"
+msgstr "Zertifikat (nicht vertrauenswürdig)"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:684
+msgid "yes"
+msgstr "ja"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:684
+msgid "no"
+msgstr "nein"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:685
+msgid "not offered"
+msgstr "nicht angeboten"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:687
+msgid "max. size: %s MB"
+msgstr "max. Größe: %s MB"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:740
+msgid "Issued for: %1$s · Issuer: %2$s · Valid until: %3$s"
+msgstr "Ausgestellt für: %1$s · Aussteller: %2$s · Gültig bis: %3$s"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:746
+msgid "self-signed"
+msgstr "selbstsigniert"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:749
+msgid "EXPIRED"
+msgstr "ABGELAUFEN"
+
+#: includes/class-smtp-mailer-fb-diagnostics.php:752
+msgid "expires in %d days"
+msgstr "läuft in %d Tagen ab"
+
